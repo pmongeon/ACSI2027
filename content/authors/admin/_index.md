@@ -45,7 +45,7 @@ Comme l’ACSI cherche à être un lieu d’échange pour les sciences de l'info
 - Bibliométrie et communication savante
 - Politique et éthique de l'information
 - Patrimoine culturel et préservation
-- Gestion de l'information sur la santé
+- La science de l’information en santé
 - Diversité, équité et inclusion dans les sciences de l'information
 
 Les perspectives diverses (théoriques ou appliquées) ainsi que les méthodologies variées et innovantes sont les bienvenues.
