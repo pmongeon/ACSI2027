@@ -65,7 +65,7 @@ Chaque année, les prix CAIS/ACSI récompensent des travaux exceptionnels issus 
 
 ## Comité organisateur
 - Anton Boudreau Ninkov (Université de Montréal)
-- Fatou Bah (University of Ottawa)
+- Fatou Bah (Université d'Ottawa)
 - Claire Burrows (McGill University)
 - Sarah Cameron-Pesant (Université de Montréal)
 - Lucia Céspedes (Université de Montréal, Érudit)
@@ -73,5 +73,6 @@ Chaque année, les prix CAIS/ACSI récompensent des travaux exceptionnels issus 
 - Samuel Desnoyers (Université de Montréal)
 - Christine Dufour (Université de Montréal)
 - Constance Poitras (Université de Montréal)
+- Chantal Ripp (Université d'Ottawa)
 - Adrien Savard-Arseneault (Université de Montréal)
 - Adelaide Tracey (SUNY Upstate)
