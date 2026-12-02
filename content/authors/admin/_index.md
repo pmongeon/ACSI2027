@@ -76,3 +76,10 @@ Chaque année, les prix CAIS/ACSI récompensent des travaux exceptionnels issus 
 - Chantal Ripp (Université d'Ottawa)
 - Adrien Savard-Arseneault (Université de Montréal)
 - Adelaide Tracey (SUNY Upstate)
+
+
+## Commenditaires
+Merci à nos commenditaires pour leur précieux soutien.
+    Érudit
+    L’Association canadienne des bibliothèques de recherche (CARL)
+    Calcul Québec
