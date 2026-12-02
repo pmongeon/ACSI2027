@@ -83,3 +83,7 @@ Merci à nos commenditaires pour leur précieux soutien.
 - Érudit
 - L’Association canadienne des bibliothèques de recherche (CARL)
 - Calcul Québec
+
+![Érudit](/img/erudit.png)
+![CARL 2027](/img/carl.png)
+![Calcul Québec](/img/calculquebec.jpg)
