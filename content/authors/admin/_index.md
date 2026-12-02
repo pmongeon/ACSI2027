@@ -80,6 +80,6 @@ Chaque année, les prix CAIS/ACSI récompensent des travaux exceptionnels issus 
 
 ## Commenditaires
 Merci à nos commenditaires pour leur précieux soutien.
-    Érudit
-    L’Association canadienne des bibliothèques de recherche (CARL)
-    Calcul Québec
+- Érudit
+- L’Association canadienne des bibliothèques de recherche (CARL)
+- Calcul Québec
